@@ -9,6 +9,10 @@ ModelDock helps you start and stop `llama-server`, choose a local GGUF model, te
 
 > **Independent project disclaimer:** ModelDock is not made by, affiliated with, endorsed by, or sponsored by Meta, ggml.ai, or the llama.cpp project. It does not replace, modify, or include llama.cpp. It starts the separate `llama-server` executable you install or explicitly download. “Llama”, “llama.cpp”, and related names belong to their respective owners.
 
+## Download
+
+Download the Windows x64 app from [GitHub Releases](https://github.com/Lucifer-993/modeldock/releases/latest). The release contains the ModelDock app only; install or download llama.cpp separately, and provide your own GGUF model.
+
 ## Desktop preview
 
 ![ModelDock desktop control center](assets/modeldock-desktop-preview.png)
