@@ -1,0 +1,20 @@
+{
+  "engine": "C:\\path\\to\\llama.cpp",
+  "models_folder": "C:\\path\\to\\models",
+  "model": "your-model-q4_k_m.gguf",
+  "port": 8080,
+  "context": 16384,
+  "threads": 8,
+  "parallel": 1,
+  "gpu_layers": 0,
+  "flash_attn": "auto",
+  "api_key": "replace-with-a-private-local-key",
+  "enforce_key": true,
+  "mode": "local",
+  "remote_name": "My Remote API",
+  "remote_model": "gpt-4o",
+  "remote_url": "https://api.openai.com/v1",
+  "remote_key": "",
+  "remote_context": 128000,
+  "remote_output": 8192
+}

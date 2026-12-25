@@ -1,0 +1,32 @@
+# Build output
+target/
+dist/
+build/
+*.exe
+*.dll
+*.res
+
+# Runtime folders (created next to the app)
+models/
+downloads/
+llama.cpp/
+__pycache__/
+*.pyc
+
+# Personal settings and logs
+settings.json
+api_profiles.json
+*.log
+panel.log
+**/*.log
+*.tmp
+*.bak
+
+# Model files
+*.gguf
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
