@@ -1,9 +1,23 @@
-# ModelDock
+<p align="center">
+  <img src="rust/icon_512.png" alt="ModelDock logo" width="160">
+</p>
 
-**A small Windows desktop control center for running local models with llama.cpp and connecting compatible coding tools to them.**
+<h1 align="center">ModelDock</h1>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Platform: Windows](https://img.shields.io/badge/platform-Windows-blue.svg)](#requirements)
+<p align="center"><strong>A simple Windows control center for connecting local models to your IDE and coding agents.</strong></p>
+
+<p align="center">
+  ☕ <a href="https://sultansingh.in/support/">Buy me a Chai</a>
+  &nbsp;·&nbsp;
+  🐛 <a href="https://github.com/Lucifer-993/modeldock/issues/new/choose">Report a bug or suggest an improvement</a>
+</p>
+
+<p align="center">Built by <a href="https://bhashya.in/ad">Ashapura Digitals</a></p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
+  <a href="#requirements"><img src="https://img.shields.io/badge/platform-Windows-blue.svg" alt="Platform: Windows"></a>
+</p>
 
 ModelDock helps you start and stop `llama-server`, choose a local GGUF model, test the API, and copy connection settings into an IDE or coding agent that supports the OpenAI-compatible API.
 
